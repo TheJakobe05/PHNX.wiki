@@ -3,6 +3,17 @@
 PHNX lets you create your own theme by defining colors and optional images in the `PHNX.txt` config file.  
 All custom theme values use the `CT` prefix. Colors support hex with alpha; image options take file paths.
 
+## Screenshot Examples
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://github.com/TheJakobe05/PHNX/blob/main/wiki-pictures/mtg-theme.png?raw=true" alt="mtg-theme" width="500"></td>
+    <td align="center"><img src="https://github.com/TheJakobe05/PHNX/blob/main/wiki-pictures/aruthor-theme.png?raw=true" alt="aruthor-theme" width="500"></td>
+    <td align="center"><img src="https://github.com/TheJakobe05/PHNX/blob/main/wiki-pictures/zelda-theme.png?raw=true" alt="zelda-theme" width="500"></td>
+  </tr>
+</table>
+
+
 ## How It Works
 
 1. Open your config file (`PHNX.txt` in your home directory) via **Preferences → Open Config** or by editing it directly.
